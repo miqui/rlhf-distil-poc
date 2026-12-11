@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: rlhf-distil-poc
+Version: 0.1.0
+Summary: Small RLHF proof of concept: DistilBERT reward model, DPO vs PPO on distilgpt2
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: accelerate==1.16.0
+Requires-Dist: datasets==5.2.0
+Requires-Dist: torch==2.15.0
+Requires-Dist: transformers==5.27.1
+Requires-Dist: trl==1.20.0

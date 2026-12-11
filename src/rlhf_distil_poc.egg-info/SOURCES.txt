@@ -1,0 +1,15 @@
+pyproject.toml
+src/rlhf_distil/__init__.py
+src/rlhf_distil/common.py
+src/rlhf_distil/compare.py
+src/rlhf_distil/dpo.py
+src/rlhf_distil/policy_eval.py
+src/rlhf_distil/ppo.py
+src/rlhf_distil/reward_model.py
+src/rlhf_distil/score.py
+src/rlhf_distil_poc.egg-info/PKG-INFO
+src/rlhf_distil_poc.egg-info/SOURCES.txt
+src/rlhf_distil_poc.egg-info/dependency_links.txt
+src/rlhf_distil_poc.egg-info/entry_points.txt
+src/rlhf_distil_poc.egg-info/requires.txt
+src/rlhf_distil_poc.egg-info/top_level.txt

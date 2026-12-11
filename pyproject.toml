@@ -1,0 +1,35 @@
+[project]
+name = "rlhf-distil-poc"
+version = "0.1.0"
+description = "Small RLHF proof of concept: DistilBERT reward model, DPO vs PPO on distilgpt2"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate==1.16.0",
+    "datasets==5.2.0",
+    "torch==2.15.0",
+    "transformers==5.27.1",
+    "trl==1.20.0",
+]
+
+[project.scripts]
+score = "rlhf_distil.score:main"
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.7",
+]
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]

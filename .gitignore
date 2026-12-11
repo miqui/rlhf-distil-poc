@@ -1,0 +1,10 @@
+data/
+outputs/
+checkpoints/
+*.pt
+*.safetensors
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.hf_cache/
